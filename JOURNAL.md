@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/vw8gy4v4qdhnyf8st43xpwgu)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A minimalist split keyboard
+> A minimalist split keyboard using the low profile Kalih choc v2 case and custom made case for the slim profile and also with  the battery sense feature and close curve case for the comfort.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
